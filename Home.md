@@ -2,7 +2,7 @@ Welcome to the kitsu-plugin wiki!
 
 Ussage:
 
-    [kitsu url="https://kitsu.io/anime/new-game"]
+    [kitsu anime="new-game"]
 
 Result:
 
